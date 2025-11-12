@@ -9,6 +9,7 @@ router.get('/', (req, res) => res.sendStatus(201));
 
 router.post('/', async (req, res) => {
     try{
+        //precisa de uma validação melhor pois está passando pro banco
         const hashSenha = await bcrypt.hash(req.body.senha, 10);
         req.body.senha = hashSenha;
         const results = await db.cadastrarUsuario(req.body);

@@ -1,0 +1,22 @@
+# Node
+node_modules/
+.env
+*.log
+coverage/
+dist/
+build/
+.cache/
+
+# React
+/.next/
+/out/
+/build/
+
+# Banco
+*.sqlite
+*.db
+*.sql
+
+# Sistema
+.DS_Store
+Thumbs.db
